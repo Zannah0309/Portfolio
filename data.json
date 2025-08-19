@@ -1,0 +1,30 @@
+{
+"skills": ["HTML", "CSS", "JavaScript", "Bootstrap", "JSP", "JDBC", "Oracle SQL", "Tomcat"],
+"projects": [
+{
+"title": "Student Attendance System",
+"description": "Web-based attendance system developed with JSP and Oracle database.",
+"github": "https://github.com/Zannah0309/Attendence-system"
+},
+{
+"title": "Library Management System",
+"description": "A full library system built using Oracle SQL, JSP, JDBC, and Tomcat with features like issue, return, overdue check, and search.",
+"github": "https://github.com/Zannah0309/Projects"
+},
+{
+"title": "Personal Portfolio",
+"description": "Responsive portfolio website built with HTML, CSS, JS, JSON.",
+"github": "https://github.com/Zannah0309/Portfolio"
+},
+{
+"title": "Online Library (Upcoming)",
+"description": "An upcoming project for an online library platform with category-based browsing and user registration by using HTML, CSS , JS ,JSON.",
+"github": ""
+},
+{
+"title": "Student Result and Attendence Management System (Upcoming)",
+"description": "A comprehensive system for managing student results and attendance using Java and Oracle. The project leverages stored procedures and triggers for automated data processing, ensuring accuracy and efficiency in recording, calculating, and reporting academic performance and attendance",
+"github": ""
+}
+]
+}
